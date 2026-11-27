@@ -94,7 +94,7 @@ Ich habe einen tollen Matherechner programmiert, siehe hier mein toller Code: [s
 - [ ] Blackjack spiel programmieren
 - [ ] Reaktionstester programmieren
 - [ ] Münzwurfstatistik programmieren
-- [ ] Ein Countdown Timer programmieren
+
 ## Hausaufgaben
 - [ ] Bombe Entschärfen Spiel
  
