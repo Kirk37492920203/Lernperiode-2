@@ -97,5 +97,15 @@ Ich habe einen tollen Matherechner programmiert, siehe hier mein toller Code: [s
 
 ## Hausaufgaben
 - [ ] Bombe Entschärfen Spiel
+- [ ] Hangman Spiel
+
+Zusammenfassung:
+Heute habe ich einen Blackjackspiel Programmiert, Reaktionstester und eine Münzwurfstatistik. Die sind alle in github unterlegen mit den passenden dateinamen.
+
+## 📅 04.12.2026
+- [ ] Dungeon fight grosses projekt anfangen
+- [ ] Würfelspiel
+- [ ] Einkaufsliste
+
  
  
