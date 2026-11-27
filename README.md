@@ -90,7 +90,7 @@ Ich habe einen tollen Matherechner programmiert, siehe hier mein toller Code: [s
 - [ ] Mathe Hilfer programmieren
 - [ ] Code Hilfer programmieren
 
- ## 📅 20.11.2026 
+ ## 📅 27.11.2026 
 - [ ] Blackjack spiel programmieren
 - [ ] Reaktionstester programmieren
 - [ ] Münzwurfstatistik programmieren
