@@ -105,7 +105,21 @@ Heute habe ich einen Blackjackspiel Programmiert, Reaktionstester und eine Münz
 ## 📅 04.12.2026
 - [ ] Dungeon fight grosses projekt anfangen
 - [ ] Würfelspiel
-- [ ] Einkaufsliste
+
+      Zusammenfassung:
+      Heute habe ich einen Würfelspiel programmiert und meinen Dungeon fighting game Projekt angefangen, wo man sich durch verschiedene Räume durchkämpfen muss
+
+## Hausaufgaben 
+- [ ] Einkaufsliste machen
+- [ ] Kalender 1ste aufgabe lösen
+
+## 📅 11.12.2026
+- [ ] Dungeon Projekt Schwierigkeitsmodus programmieren
+- [ ] Dungeon projekt mit farben verbessern
+ 
+
+
+
 
  
  
