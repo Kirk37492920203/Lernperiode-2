@@ -129,7 +129,7 @@ Zusammenfassung: Heute habe ich in meinem Dungeon projekt eine Schwierigkeit fes
 - [ ] Händler zum Gold ausgeben programmieren
 - [ ] Bosskampf und Spielziel hinzufügen
 - [ ] Dungeon-Spiel mit Forms-Oberfläche gestalten
-- [ ] 
+- [ ] advent of code day 3 teil 1
 
 
 
