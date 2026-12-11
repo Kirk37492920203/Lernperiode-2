@@ -116,6 +116,8 @@ Heute habe ich einen Blackjackspiel Programmiert, Reaktionstester und eine Münz
 ## 📅 11.12.2026
 - [ ] Dungeon Projekt Schwierigkeitsmodus programmieren
 - [ ] Dungeon projekt mit farben verbessern
+
+Zusammenfassung: Heute habe ich in meinem Dungeon projekt eine Schwierigkeit festgelegt und noch die darstellung davon farbig verbessert.
  
 
 
