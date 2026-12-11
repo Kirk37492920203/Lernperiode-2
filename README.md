@@ -118,6 +118,23 @@ Heute habe ich einen Blackjackspiel Programmiert, Reaktionstester und eine Münz
 - [ ] Dungeon projekt mit farben verbessern
 
 Zusammenfassung: Heute habe ich in meinem Dungeon projekt eine Schwierigkeit festgelegt und noch die darstellung davon farbig verbessert.
+
+## Hausaufgabe
+- [ ] Advent of Code day 2 teil 1
+- [ ] Advent of Code day 2 teil 2
+
+## 📅 18.12.2026
+- [ ] Dokumentation und Reflexion von Lernperiode 2
+- [ ] Neue Gegner und Ereignisse einbauen im Dungeonprojekt
+- [ ] Händler zum Gold ausgeben programmieren
+- [ ] Bosskampf und Spielziel hinzufügen
+- [ ] Dungeon-Spiel mit Forms-Oberfläche gestalten
+- [ ] 
+
+
+
+
+
  
 
 
