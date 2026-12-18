@@ -21,27 +21,29 @@ Ein Dungeon-Spiel mit Fenster (Windows Forms): Man kämpft sich durch 10 Räume,
 
 ## 🗂 Alle Projekte
 
+Alle kleinen Programme liegen im Ordner [`Programme`](Programme).
+
 | Projekt | Was es macht |
 |---|---|
-| [Zahlen Guesser](<Zahlen Guesser Hausaufgabe>) | Zahl erraten, der Bereich ist frei wählbar (z. B. 1–100) |
-| [Französisch Voci-Trainer](Franzvocitrainer.cs) | Fragt 25 Wörter ab und vergibt Punkte |
-| [Englisch Voci + Miniprüfung](<Englisch x Miniprüfung HA.cs>) | Voci-Trainer mit kleiner Prüfung |
-| [C#-Quiz](<C sharp miniprüfung.cs>) | Kleines Quiz über C# |
-| [Matherechner](Matherechner.cs) · [mit Miniprüfung](<Matherechner x Miniprüfung.cs>) | Rechnet mit der Operation, die man wählt |
-| [Farbenkombinator](Farbenkombinator) | Zwei Farben mischen, z. B. rot + blau = violett |
-| [Schere-Stein-Papier](<Schere - Stein - Papier Spiel>) | Klassisches Spiel gegen den Computer |
+| [Zahlen Guesser](<Programme/Zahlen Guesser Hausaufgabe.cs>) | Zahl erraten, der Bereich ist frei wählbar (z. B. 1–100) |
+| [Französisch Voci-Trainer](Programme/Franzvocitrainer.cs) | Fragt 25 Wörter ab und vergibt Punkte |
+| [Englisch Voci + Miniprüfung](<Programme/Englisch x Miniprüfung HA.cs>) | Voci-Trainer mit kleiner Prüfung |
+| [C#-Quiz](<Programme/C sharp miniprüfung.cs>) | Kleines Quiz über C# |
+| [Matherechner](Programme/Matherechner.cs) · [mit Miniprüfung](<Programme/Matherechner x Miniprüfung.cs>) | Rechnet mit der Operation, die man wählt |
+| [Farbenkombinator](Programme/Farbenkombinator.cs) | Zwei Farben mischen, z. B. rot + blau = violett |
+| [Schere-Stein-Papier](<Programme/Schere - Stein - Papier Spiel.cs>) | Klassisches Spiel gegen den Computer |
 | [Passwort Generator](<Passwort Generator>) | Erstellt Passwörter und prüft, wie sicher sie sind |
-| [Casino Slot Machine](<Casino Slot machine>) | Spielautomat mit Jackpot |
-| [Mathe Helfer](<Mathe Helfer>) · [Code Helfer](<Code helfer>) | Kleine Hilfsprogramme |
-| [Blackjack](Blackjack) | Kartenspiel gegen den Dealer |
-| [Reaktionszeit](Reaktionszeit) | Misst, wie schnell man reagiert |
-| [Münzwurf](Munzwurf) | Münzwurf-Statistik |
-| [Bomben entschärfen](<Bomben entschärfen>) | Rätselspiel unter Zeitdruck |
-| [Hangman](<Hangman spiel>) | Wörter erraten Buchstabe für Buchstabe |
-| [Würfelspiel](<Würfel spiel>) | Spieler gegen Computer würfeln |
-| [Einkaufsliste](Einkaufsliste) | Produkte auswählen, Preis am Ende |
+| [Casino Slot Machine](<Programme/Casino Slot machine.cs>) | Spielautomat mit Jackpot |
+| [Mathe Helfer](<Programme/Mathe Helfer.cs>) · [Code Helfer](<Programme/Code helfer.cs>) | Kleine Hilfsprogramme |
+| [Blackjack](Programme/Blackjack.cs) | Kartenspiel gegen den Dealer |
+| [Reaktionszeit](Programme/Reaktionszeit.cs) | Misst, wie schnell man reagiert |
+| [Münzwurf](Programme/Munzwurf.cs) | Münzwurf-Statistik |
+| [Bomben entschärfen](<Programme/Bomben entschärfen.cs>) | Rätselspiel unter Zeitdruck |
+| [Hangman](<Programme/Hangman spiel.cs>) | Wörter erraten Buchstabe für Buchstabe |
+| [Würfelspiel](<Programme/Würfel spiel.cs>) | Spieler gegen Computer würfeln |
+| [Einkaufsliste](Programme/Einkaufsliste.cs) | Produkte auswählen, Preis am Ende |
 | [Dungeon (Konsole)](<Dungeon game projekt>) | Erste Version vom Dungeon-Spiel |
-| Advent of Code: [Tag 1](<Advent of Code Day 1>) · [Tag 2.1](<Advent of code day 2 teil 1>) · [Tag 2.2](<advent of code day 2 teil 2>) | Programmier-Rätsel aus dem Adventskalender |
+| Advent of Code: [Tag 1](<Programme/Advent of Code Day 1.cs>) · [Tag 2.1](<Programme/Advent of Code Day 2 Teil 1.cs>) · [Tag 2.2](<Programme/Advent of Code Day 2 Teil 2.cs>) | Programmier-Rätsel aus dem Adventskalender |
 
 📄 Dokumente zum Kalorienrechner (Modul 319): [IPERKA](IPERKA_Kalorienrechner.docx) · [Anforderungsanalyse](<Anforderungsanalyse_Kalorienrechner Leon Kadriu und Tim Belser.docx>)
 
@@ -104,7 +106,7 @@ Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der U
 - [x] (HA) Englisch-Voci-Trainer mit Miniprüfung bauen
 - [ ] Modul-319-Projekt dokumentieren
 
-✍️ Ich habe einen tollen Matherechner programmiert. Hier ist mein Code: [Matherechner x Miniprüfung](<Matherechner x Miniprüfung.cs>)
+✍️ Ich habe einen tollen Matherechner programmiert. Hier ist mein Code: [Matherechner x Miniprüfung](<Programme/Matherechner x Miniprüfung.cs>)
 
 ---
 
@@ -185,7 +187,7 @@ Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der U
 - [x] Händler zum Gold ausgeben programmieren
 - [x] Bosskampf und Spielziel hinzufügen
 - [x] Dungeon-Spiel mit Forms-Oberfläche gestalten
-
+- [ ] Advent of Code: Tag 3, Teil 1
 
 ✍️ Heute habe ich mein Dungeon-Projekt fertig gemacht. Es gibt jetzt neue Gegner, einen Händler, einen Heilbrunnen und am Schluss einen Bosskampf gegen den Drachen. Ausserdem läuft das Spiel jetzt in einem richtigen Fenster mit Buttons (Windows Forms). Das ganze Projekt habe ich in ein eigenes Repository hochgeladen: [Dungeon-Projekt](https://github.com/Kirk37492920203/Dungeon-Projekt)
 
