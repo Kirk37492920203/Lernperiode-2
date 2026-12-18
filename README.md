@@ -1,144 +1,203 @@
+# 💻 Lern-Periode 2
 
-# Lern-Periode 2
+**Leon Kadriu** · Informatik mit C# · 16.10.2026 – 18.12.2026
+
+In dieser Lernperiode habe ich viele kleine C#-Programme geschrieben und zum Schluss mein grosses **Dungeon-Projekt** gebaut.
+Unten findest du alle Projekte, mein Arbeitsjournal und meine Reflexion.
+
+---
+
+## ⭐ Hauptprojekt: Dungeon-Spiel
+
+Ein Dungeon-Spiel mit Fenster (Windows Forms): Man kämpft sich durch 10 Räume, sammelt Gold, kauft Tränke beim Händler und besiegt am Ende den Drachen.
+
+| | |
+|---|---|
+| 📦 **Repository** | [Dungeon-Projekt](https://github.com/Kirk37492920203/Dungeon-Projekt) |
+| 🎮 **Features** | 3 Schwierigkeitsgrade, Gegner, Truhen, Händler, Heilbrunnen, Bosskampf |
+| 🛠 **Technik** | C#, .NET 10, Windows Forms, `Random`, `if` / `else` |
+
+---
+
+## 🗂 Alle Projekte
+
+| Projekt | Was es macht |
+|---|---|
+| [Zahlen Guesser](<Zahlen Guesser Hausaufgabe>) | Zahl erraten, der Bereich ist frei wählbar (z. B. 1–100) |
+| [Französisch Voci-Trainer](Franzvocitrainer.cs) | Fragt 25 Wörter ab und vergibt Punkte |
+| [Englisch Voci + Miniprüfung](<Englisch x Miniprüfung HA.cs>) | Voci-Trainer mit kleiner Prüfung |
+| [C#-Quiz](<C sharp miniprüfung.cs>) | Kleines Quiz über C# |
+| [Matherechner](Matherechner.cs) · [mit Miniprüfung](<Matherechner x Miniprüfung.cs>) | Rechnet mit der Operation, die man wählt |
+| [Farbenkombinator](Farbenkombinator) | Zwei Farben mischen, z. B. rot + blau = violett |
+| [Schere-Stein-Papier](<Schere - Stein - Papier Spiel>) | Klassisches Spiel gegen den Computer |
+| [Passwort Generator](<Passwort Generator>) | Erstellt Passwörter und prüft, wie sicher sie sind |
+| [Casino Slot Machine](<Casino Slot machine>) | Spielautomat mit Jackpot |
+| [Mathe Helfer](<Mathe Helfer>) · [Code Helfer](<Code helfer>) | Kleine Hilfsprogramme |
+| [Blackjack](Blackjack) | Kartenspiel gegen den Dealer |
+| [Reaktionszeit](Reaktionszeit) | Misst, wie schnell man reagiert |
+| [Münzwurf](Munzwurf) | Münzwurf-Statistik |
+| [Bomben entschärfen](<Bomben entschärfen>) | Rätselspiel unter Zeitdruck |
+| [Hangman](<Hangman spiel>) | Wörter erraten Buchstabe für Buchstabe |
+| [Würfelspiel](<Würfel spiel>) | Spieler gegen Computer würfeln |
+| [Einkaufsliste](Einkaufsliste) | Produkte auswählen, Preis am Ende |
+| [Dungeon (Konsole)](<Dungeon game projekt>) | Erste Version vom Dungeon-Spiel |
+| Advent of Code: [Tag 1](<Advent of Code Day 1>) · [Tag 2.1](<Advent of code day 2 teil 1>) · [Tag 2.2](<advent of code day 2 teil 2>) | Programmier-Rätsel aus dem Adventskalender |
+
+📄 Dokumente zum Kalorienrechner (Modul 319): [IPERKA](IPERKA_Kalorienrechner.docx) · [Anforderungsanalyse](<Anforderungsanalyse_Kalorienrechner Leon Kadriu und Tim Belser.docx>)
+
+---
 
 ## 📋 Grob-Planung
 
-Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark; in welchen sind die ungenügend? Welche davon sind besonders wichtig?
-
-Was wäre ein geeignetes Projekt für diese LP1?
-
----
-
-## 📅 16.10.2026
-
-### AP 1
-
-1. Einen Numberguesser programmiert
-2. Eine neue Lernperiode in Github erstellt und Projekt Ideen gesammelt
-
-✍️ Heute habe ich ein number guesser in Visual Studio programmiert. Dazu habe ich noch eine neue Lernperiode erstellt.
-
-Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der user entscheiden kann von wo bis wo er guessen will Z.B. 1-10 oder 1-100.
-
-(50-100 Wörter)
+> Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark; in welchen sind die ungenügend? Welche davon sind besonders wichtig?
+>
+> Was wäre ein geeignetes Projekt für diese LP?
 
 ---
 
-## 📅 23.10.2026 HA
+## 📅 Arbeitsjournal
 
-- [ ] Numberguesser weiterprogrammieren, sodass der user entscheiden kann von wo bis wo er raten will Z.B. 1-10 oder 1-100.
+### 📅 16.10.2026
+
+**Ziele**
+- [x] Einen Numberguesser programmieren
+- [x] Eine neue Lernperiode in GitHub erstellen und Projektideen sammeln
+
+✍️ Heute habe ich einen Numberguesser in Visual Studio programmiert. Dazu habe ich noch eine neue Lernperiode erstellt.
+Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der User entscheiden kann, von wo bis wo er raten will, z. B. 1–10 oder 1–100.
+
+**🏠 Hausaufgabe**
+- [x] Numberguesser weiterprogrammieren: Der User wählt den Bereich, z. B. 1–10 oder 1–100
 
 ---
 
-## 📅 23.10.2026 Unterricht
+### 📅 23.10.2026
 
-- [ ] Französisches Voci Trainer programmieren
-- [ ] Arrays und Schleifen besser nutzen können
+**Ziele**
+- [x] Französisch-Voci-Trainer programmieren
+- [x] Arrays und Schleifen besser nutzen können
 - [ ] Projekt 319 weitermachen
-- [ ] Französisch Voci 25 Wörter lang machen mit Punkte
+- [x] Französisch-Voci auf 25 Wörter mit Punkten erweitern
 
-### Französisch Voci-Trainer
-
-Im Unterricht habe ich angefangen, einen Französisch-Voci-Trainer in C# zu programmieren, der 25 Wörter abfragt und für jede richtige Antwort einen Punkt gibt. Dabei habe ich gelernt, Arrays und Schleifen einzusetzen. Im Unterricht bin ich nicht ganz fertig geworden, deshalb mache ich den Rest als Hausaufgabe fertig.
+✍️ Im Unterricht habe ich angefangen, einen Französisch-Voci-Trainer in C# zu programmieren, der 25 Wörter abfragt und für jede richtige Antwort einen Punkt gibt. Dabei habe ich gelernt, Arrays und Schleifen einzusetzen. Im Unterricht bin ich nicht ganz fertig geworden, deshalb mache ich den Rest als Hausaufgabe fertig.
 
 ---
 
-## 📅 23.10.2026 Unterricht
+### 📅 30.10.2026
 
-- [ ] Modul 319 projekt weiter programmieren
-- [ ] Scope besser nutzen können
-- [ ] Ein kleines Quiz über C- Sharp programmieren
-- [ ] Ein Mathe berechner Programm wo der benutzer entscheidet welche operationen er wählen möchte
+**Ziele**
+- [ ] Modul-319-Projekt weiter programmieren
+- [x] Scope besser nutzen können
+- [x] Ein kleines Quiz über C# programmieren
+- [x] Einen Matherechner programmieren, bei dem der Benutzer die Operation wählt
 
----
-
-## 📅 30.10.2026 Unterricht
-
-Ich habe im Unterricht meinen Mathe berechner programmiert, Modul 319 Projekt weitergemacht und habe Scope mir noch besser angeschaut.
+✍️ Ich habe im Unterricht meinen Matherechner programmiert, das Modul-319-Projekt weitergemacht und mir Scope noch besser angeschaut.
 
 ---
 
-## 📅 6.11.2026
+### 📅 06.11.2026
 
+**Ziele**
 - [ ] Modul 319 weiterprogrammieren
-- [x] Kleines Quiz über C sharp programmieren
-- [x] Matherechner mini prüfung programmieren
-- [ ] (HA) Englisch Voci Trainer bauen mit mini prüfung
-- [ ]  Modul 319 Projekt dokumentieren
+- [x] Kleines Quiz über C# programmieren
+- [x] Matherechner-Miniprüfung programmieren
+- [x] (HA) Englisch-Voci-Trainer mit Miniprüfung bauen
+- [ ] Modul-319-Projekt dokumentieren
 
-Ich habe einen tollen Matherechner programmiert, siehe hier mein toller Code: [siehe hier](https://github.com/Kirk37492920203/Lernperiode-2/blob/main/Matherechner%20x%20Minipr%C3%BCfung.cs)
+✍️ Ich habe einen tollen Matherechner programmiert. Hier ist mein Code: [Matherechner x Miniprüfung](<Matherechner x Miniprüfung.cs>)
 
 ---
 
-## 📅 13.11.2026
+### 📅 13.11.2026
 
-- [ ] Wissen, wie man Files in C sharp hinzufügt
-- [ ] IPERKA Dokument vom Projekt Kalorienrechner
-- [ ] Farbenkombinator in C sharp programmieren
+**Ziele**
+- [x] Wissen, wie man Files in C# hinzufügt
+- [x] IPERKA-Dokument vom Projekt Kalorienrechner
+- [x] Farbenkombinator in C# programmieren
 
- Ich habe heute meine IPERKA Doku fertiggestellt, einen Farbenkombinator programmiert wo du 2 Farben angeben kannst wie rot und blau gibt violett. Und ich habe noch geschaut wie man Files in C sharp reintut und wie man C sharp dazu bringt sie zu lesen.
+✍️ Ich habe heute meine IPERKA-Doku fertiggestellt und einen Farbenkombinator programmiert, bei dem man 2 Farben angibt, z. B. rot und blau ergibt violett. Ausserdem habe ich geschaut, wie man Files in C# hinzufügt und wie C# sie lesen kann.
 
-## 📅 20.11.2026 
-- [ ] Einen Schere - Stein- Papier Game programmieren
-- [ ] Passwort Generator mit einer Sicherheitsprüfung
-- [ ] Casino Slot machine mit Jackpot programmieren
+---
 
-      Heute habe ich mit C# programmiert. Ich habe drei kleine Programme gemacht: Schere-Stein-Papier, einen Passwort-Generator und eine Slot-Machine. Dabei habe ich Schleifen, Zufallszahlen und if-Abfragen benutzt. Es hat Spaß gemacht, war aber manchmal ein bisschen schwierig.
+### 📅 20.11.2026
 
+**Ziele**
+- [x] Ein Schere-Stein-Papier-Spiel programmieren
+- [x] Passwort-Generator mit Sicherheitsprüfung
+- [x] Casino-Slot-Machine mit Jackpot programmieren
 
-## Hausaufgaben
-- [ ] Mathe Hilfer programmieren
-- [ ] Code Hilfer programmieren
+✍️ Heute habe ich drei kleine Programme gemacht: Schere-Stein-Papier, einen Passwort-Generator und eine Slot-Machine. Dabei habe ich Schleifen, Zufallszahlen und if-Abfragen benutzt. Es hat Spass gemacht, war aber manchmal ein bisschen schwierig.
 
- ## 📅 27.11.2026 
-- [ ] Blackjack spiel programmieren
-- [ ] Reaktionstester programmieren
-- [ ] Münzwurfstatistik programmieren
+**🏠 Hausaufgaben**
+- [x] Mathe Helfer programmieren
+- [x] Code Helfer programmieren
 
-## Hausaufgaben
-- [ ] Bombe Entschärfen Spiel
-- [ ] Hangman Spiel
+---
 
-Zusammenfassung:
-Heute habe ich einen Blackjackspiel Programmiert, Reaktionstester und eine Münzwurfstatistik. Die sind alle in github unterlegen mit den passenden dateinamen.
+### 📅 27.11.2026
 
-## 📅 04.12.2026
-- [ ] Dungeon fight grosses projekt anfangen
-- [ ] Würfelspiel
+**Ziele**
+- [x] Blackjack-Spiel programmieren
+- [x] Reaktionstester programmieren
+- [x] Münzwurf-Statistik programmieren
 
-      Zusammenfassung:
-      Heute habe ich einen Würfelspiel programmiert und meinen Dungeon fighting game Projekt angefangen, wo man sich durch verschiedene Räume durchkämpfen muss
+✍️ Heute habe ich ein Blackjack-Spiel, einen Reaktionstester und eine Münzwurf-Statistik programmiert. Alle sind hier auf GitHub mit passenden Dateinamen gespeichert.
 
-## Hausaufgaben 
-- [ ] Einkaufsliste machen
-- [ ] Kalender 1ste aufgabe lösen
+**🏠 Hausaufgaben**
+- [x] Bombe-entschärfen-Spiel
+- [x] Hangman-Spiel
 
-## 📅 11.12.2026
-- [ ] Dungeon Projekt Schwierigkeitsmodus programmieren
-- [ ] Dungeon projekt mit farben verbessern
+---
 
-Zusammenfassung: Heute habe ich in meinem Dungeon projekt eine Schwierigkeit festgelegt und noch die darstellung davon farbig verbessert.
+### 📅 04.12.2026
 
-## Hausaufgabe
-- [ ] Advent of Code day 2 teil 1
-- [ ] Advent of Code day 2 teil 2
+**Ziele**
+- [x] Grosses Dungeon-Projekt anfangen
+- [x] Würfelspiel
 
-## 📅 18.12.2026
-- [ ] Dokumentation und Reflexion von Lernperiode 2
-- [ ] Neue Gegner und Ereignisse einbauen im Dungeonprojekt
-- [ ] Händler zum Gold ausgeben programmieren
-- [ ] Bosskampf und Spielziel hinzufügen
-- [ ] Dungeon-Spiel mit Forms-Oberfläche gestalten
-- [ ] advent of code day 3 teil 1
+✍️ Heute habe ich ein Würfelspiel programmiert und mein Dungeon-Projekt angefangen, bei dem man sich durch verschiedene Räume kämpfen muss.
 
+**🏠 Hausaufgaben**
+- [x] Einkaufsliste machen
+- [x] Advent of Code: Tag 1 lösen
 
+---
 
+### 📅 11.12.2026
 
+**Ziele**
+- [x] Dungeon-Projekt: Schwierigkeitsmodus programmieren
+- [x] Dungeon-Projekt mit Farben verbessern
 
- 
+✍️ Heute habe ich in meinem Dungeon-Projekt einen Schwierigkeitsgrad eingebaut und die Darstellung mit Farben verbessert.
 
+**🏠 Hausaufgaben**
+- [x] Advent of Code: Tag 2, Teil 1
+- [x] Advent of Code: Tag 2, Teil 2
 
+---
 
+### 📅 18.12.2026
 
- 
- 
+**Ziele**
+- [x] Dokumentation und Reflexion von Lernperiode 2
+- [x] Neue Gegner und Ereignisse ins Dungeon-Projekt einbauen
+- [x] Händler zum Gold ausgeben programmieren
+- [x] Bosskampf und Spielziel hinzufügen
+- [x] Dungeon-Spiel mit Forms-Oberfläche gestalten
+- [ ] Advent of Code: Tag 3, Teil 1
+
+✍️ Heute habe ich mein Dungeon-Projekt fertig gemacht. Es gibt jetzt neue Gegner, einen Händler, einen Heilbrunnen und am Schluss einen Bosskampf gegen den Drachen. Ausserdem läuft das Spiel jetzt in einem richtigen Fenster mit Buttons (Windows Forms). Das ganze Projekt habe ich in ein eigenes Repository hochgeladen: [Dungeon-Projekt](https://github.com/Kirk37492920203/Dungeon-Projekt)
+
+---
+
+## 🔁 Reflexion
+
+**Was lief gut?**
+Ich habe in dieser Lernperiode sehr viele Programme geschrieben, von kleinen Spielen bis zu meinem Dungeon-Projekt. Dabei bin ich mit Schleifen, `if`-Abfragen, Zufallszahlen und Arrays viel sicherer geworden.
+
+**Was war schwierig?**
+Manche Aufgaben waren am Anfang zu kompliziert für mich. Am meisten Mühe hatte ich mit Windows Forms, weil dort alles über Buttons läuft und nicht mehr in einer Schleife wie in der Konsole.
+
+**Was nehme ich mit?**
+Ich habe gelernt, ein grösseres Projekt in kleine Arbeitspakete aufzuteilen und Schritt für Schritt zu erweitern. In der nächsten Lernperiode möchte ich das Modul-319-Projekt besser einplanen und mehr mit Forms machen.
