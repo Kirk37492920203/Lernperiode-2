@@ -185,7 +185,7 @@ Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der U
 - [x] Händler zum Gold ausgeben programmieren
 - [x] Bosskampf und Spielziel hinzufügen
 - [x] Dungeon-Spiel mit Forms-Oberfläche gestalten
-- [ ] Advent of Code: Tag 3, Teil 1
+
 
 ✍️ Heute habe ich mein Dungeon-Projekt fertig gemacht. Es gibt jetzt neue Gegner, einen Händler, einen Heilbrunnen und am Schluss einen Bosskampf gegen den Drachen. Ausserdem läuft das Spiel jetzt in einem richtigen Fenster mit Buttons (Windows Forms). Das ganze Projekt habe ich in ein eigenes Repository hochgeladen: [Dungeon-Projekt](https://github.com/Kirk37492920203/Dungeon-Projekt)
 
