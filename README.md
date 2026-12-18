@@ -185,6 +185,7 @@ Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der U
 - [x] Händler zum Gold ausgeben programmieren
 - [x] Bosskampf und Spielziel hinzufügen
 - [x] Dungeon-Spiel mit Forms-Oberfläche gestalten
+- [ ] Advent of Code: Tag 3, Teil 1
 
 ✍️ Heute habe ich mein Dungeon-Projekt fertig gemacht. Es gibt jetzt neue Gegner, einen Händler, einen Heilbrunnen und am Schluss einen Bosskampf gegen den Drachen. Ausserdem läuft das Spiel jetzt in einem richtigen Fenster mit Buttons (Windows Forms). Das ganze Projekt habe ich in ein eigenes Repository hochgeladen: [Dungeon-Projekt](https://github.com/Kirk37492920203/Dungeon-Projekt)
 
@@ -192,11 +193,32 @@ Als Hausaufgabe will ich meinen Numberguesser weiter programmieren, sodass der U
 
 ## 🔁 Reflexion
 
-**Was lief gut?**
-Ich habe in dieser Lernperiode sehr viele Programme geschrieben, von kleinen Spielen bis zu meinem Dungeon-Projekt. Dabei bin ich mit Schleifen, `if`-Abfragen, Zufallszahlen und Arrays viel sicherer geworden.
+### ✅ Was lief gut?
+In dieser Lernperiode habe ich über 20 Programme geschrieben, vom Numberguesser am Anfang bis zum Dungeon-Spiel am Ende. Dabei habe ich gemerkt, dass ich jede Woche schneller geworden bin: Am Anfang habe ich für den Numberguesser eine ganze Lektion gebraucht, später habe ich an einem Tag ein Blackjack-Spiel, einen Reaktionstester und eine Münzwurf-Statistik geschafft.
+Besonders stolz bin ich auf mein **Dungeon-Projekt**. Ich habe es in mehrere Arbeitspakete aufgeteilt und Woche für Woche erweitert: zuerst als Konsolenspiel, dann mit Schwierigkeitsgraden und Farben und am Schluss mit Händler, Bosskampf und einem richtigen Fenster.
 
-**Was war schwierig?**
-Manche Aufgaben waren am Anfang zu kompliziert für mich. Am meisten Mühe hatte ich mit Windows Forms, weil dort alles über Buttons läuft und nicht mehr in einer Schleife wie in der Konsole.
+### ⚠️ Was war schwierig?
+- **Windows Forms** war neu für mich. In der Konsole läuft alles in einer `while`-Schleife, in Forms passiert erst etwas, wenn man auf einen Button klickt. Das musste ich zuerst verstehen.
+- Bei **Advent of Code** musste ich herausfinden, wie man einen langen Input einliest und zählt, wie oft eine Zahl vorkommt.
+- Das **Modul-319-Projekt** ist zu kurz gekommen, weil ich mich vor allem auf die kleinen Programme konzentriert habe.
+- Ich habe mir manchmal **zu viel auf einmal** vorgenommen und mein Journal nicht immer direkt nachgeführt.
 
-**Was nehme ich mit?**
-Ich habe gelernt, ein grösseres Projekt in kleine Arbeitspakete aufzuteilen und Schritt für Schritt zu erweitern. In der nächsten Lernperiode möchte ich das Modul-319-Projekt besser einplanen und mehr mit Forms machen.
+### 📚 Was habe ich gelernt?
+
+| Thema | Am Anfang | Jetzt |
+|---|---|---|
+| `if` / `else` und Schleifen | 🙂 | 😎 |
+| Zufallszahlen mit `Random` | 😕 | 😎 |
+| Arrays | 😕 | 🙂 |
+| Eigene Projekte planen (Arbeitspakete) | 😕 | 🙂 |
+| Windows Forms | ❌ | 🙂 |
+| GitHub und README schreiben | 😕 | 🙂 |
+
+### 🎯 Ziele für die nächste Lernperiode
+- Das Modul-319-Projekt von Anfang an einplanen und jede Woche ein Stück daran arbeiten
+- Mehr mit Windows Forms machen, z. B. Bilder und Sounds im Dungeon-Spiel
+- Das Journal am Ende jeder Lektion direkt ausfüllen und die Ziele abhaken
+- Bei Advent of Code dranbleiben, um besser im Problemlösen zu werden
+
+### 💬 Fazit
+Die Lernperiode 2 hat mir Spass gemacht, weil ich viele eigene Spiele programmieren konnte. Ich bin mit C# deutlich sicherer geworden und weiss jetzt, wie man ein grösseres Projekt plant und Schritt für Schritt umsetzt.
